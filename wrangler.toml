@@ -1,0 +1,14 @@
+# Cloudflare Pages: statische Seite aus public/, API aus functions/ (Pages Functions).
+# Gleiches Prinzip wie bei baho.marketing, ergänzt um Workers AI.
+name = "emlak"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Workers AI: im Code als env.AI erreichbar.
+[ai]
+binding = "AI"
+
+[vars]
+# Modell lässt sich ohne Codeänderung tauschen (Liste: https://developers.cloudflare.com/workers-ai/models/)
+AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"

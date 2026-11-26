@@ -1,0 +1,15 @@
+{
+  "name": "emlak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Emlak – KI-Webseite auf Cloudflare Pages mit Workers AI",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy",
+    "check": "node --check functions/api/chat.js && node --check functions/api/health.js && node --check functions/_middleware.js && node --check public/script.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.40.0"
+  }
+}

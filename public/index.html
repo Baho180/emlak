@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emlak – Immobilien mit KI-Unterstützung</title>
+<meta name="description" content="Emlak: Ihr Ansprechpartner rund um Immobilien. Stellen Sie Ihre Fragen zu Kauf, Verkauf und Vermietung direkt unserem KI-Assistenten.">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Emlak – Immobilien mit KI-Unterstützung">
+<meta property="og:description" content="Fragen zu Kauf, Verkauf und Vermietung? Unser KI-Assistent antwortet sofort.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header class="kopf">
+  <a class="logo" href="/">Emlak</a>
+  <!-- TODO: Navigation, sobald weitere Seiten stehen -->
+</header>
+
+<main id="main" class="shell">
+  <section class="hero">
+    <p class="eyebrow">Immobilien · KI-Assistent</p>
+    <h1>Ihre Immobilienfragen, sofort beantwortet.</h1>
+    <p class="lead">Platzhaltertext: Hier stellt sich Emlak vor. Kauf, Verkauf, Vermietung und Bewertung, persönlich und mit KI-Unterstützung.</p>
+  </section>
+
+  <section class="chat" aria-labelledby="chat-titel">
+    <h2 id="chat-titel">Fragen Sie unseren KI-Assistenten</h2>
+    <div class="verlauf" id="verlauf" aria-live="polite">
+      <p class="msg msg-assistant">Hallo! Wie kann ich Ihnen rund um Immobilien helfen?</p>
+    </div>
+    <form class="eingabe" id="chat-form">
+      <label class="sr-only" for="frage">Ihre Frage</label>
+      <input id="frage" name="frage" type="text" maxlength="2000" autocomplete="off" placeholder="z. B. Was kostet eine Immobilienbewertung?" required>
+      <button type="submit">Senden</button>
+    </form>
+    <p class="hinweis">Die KI kann sich irren. Für verbindliche Auskünfte sprechen Sie bitte mit uns persönlich.</p>
+  </section>
+</main>
+
+<footer class="fuss">
+  <span>© <span id="year"></span> Emlak</span>
+  <!-- TODO: Impressum und Datenschutz verlinken (Pflicht vor dem Livegang) -->
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
