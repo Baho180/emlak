@@ -6,7 +6,7 @@
 //   AI        Workers-AI-Bindung (steht in wrangler.toml)
 //   AI_MODEL  optional, Modell-ID (Standard siehe unten)
 
-const STANDARD_MODELL = "@cf/meta/llama-3.1-8b-instruct";
+const STANDARD_MODELL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const MAX_NACHRICHTEN = 12;   // nur der jüngste Verlauf geht an die KI
 const MAX_ZEICHEN = 2000;     // pro Nachricht
 

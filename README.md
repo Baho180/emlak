@@ -48,6 +48,9 @@ copy .dev.vars.example .dev.vars
 npm run dev
 ```
 
+Falls PowerShell meldet, dass die Ausführung von Skripts deaktiviert ist: statt `npm`/`npx`
+einfach `npm.cmd`/`npx.cmd` verwenden (z. B. `npm.cmd run dev`).
+
 Dann http://localhost:8788 öffnen. Workers AI läuft auch lokal immer über Cloudflare
 (dafür der Login) und verbraucht dabei das kostenlose Kontingent des Kontos.
 

@@ -11,4 +11,4 @@ binding = "AI"
 
 [vars]
 # Modell lässt sich ohne Codeänderung tauschen (Liste: https://developers.cloudflare.com/workers-ai/models/)
-AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"
+AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
