@@ -1,5 +1,11 @@
 document.getElementById("year").textContent = String(new Date().getFullYear());
 
+// Kopfzeile: über dem Hero transparent, beim Scrollen hell.
+const kopf = document.getElementById("kopf");
+const kopfAnpassen = () => kopf.classList.toggle("gescrollt", window.scrollY > 40);
+window.addEventListener("scroll", kopfAnpassen, { passive: true });
+kopfAnpassen();
+
 // Chat mit dem KI-Endpunkt /api/chat (functions/api/chat.js).
 // Der Verlauf lebt nur im Browser-Tab und wird bei jeder Frage mitgeschickt.
 const form = document.getElementById("chat-form");
@@ -21,6 +27,15 @@ function zeigen(text, klasse) {
   verlaufEl.scrollTop = verlaufEl.scrollHeight;
   return p;
 }
+
+// Vorschlags-Knöpfe schicken ihre Frage direkt ab.
+document.querySelectorAll("#vorschlaege button").forEach((b) => {
+  b.addEventListener("click", () => {
+    if (knopf.disabled) return;
+    feld.value = b.textContent;
+    form.requestSubmit();
+  });
+});
 
 form.addEventListener("submit", async (e) => {
   e.preventDefault();

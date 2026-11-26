@@ -3,48 +3,254 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Emlak – Immobilien mit KI-Unterstützung</title>
-<meta name="description" content="Emlak: Ihr Ansprechpartner rund um Immobilien. Stellen Sie Ihre Fragen zu Kauf, Verkauf und Vermietung direkt unserem KI-Assistenten.">
-<meta name="theme-color" content="#1f3a5f">
+<title>Emlak Kuşadası – Immobilien an der türkischen Ägäis</title>
+<meta name="description" content="Ihr Maklerbüro in Kuşadası: Ferienhäuser, Wohnungen als Investment und Ihr neues Zuhause an der Ägäis. Kaufen, mieten, verkaufen – persönlich begleitet, auf Deutsch.">
+<meta name="theme-color" content="#0f2a3d">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="Emlak – Immobilien mit KI-Unterstützung">
-<meta property="og:description" content="Fragen zu Kauf, Verkauf und Vermietung? Unser KI-Assistent antwortet sofort.">
+<meta property="og:title" content="Emlak Kuşadası – Immobilien an der türkischen Ägäis">
+<meta property="og:description" content="Ferienhaus, Investment oder neues Zuhause: Wir begleiten Sie persönlich vom ersten Gespräch bis zum Grundbucheintrag.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-<header class="kopf">
-  <a class="logo" href="/">Emlak</a>
-  <!-- TODO: Navigation, sobald weitere Seiten stehen -->
+<header class="kopf" id="kopf">
+  <div class="kopf-innen">
+    <a class="logo" href="/" aria-label="Emlak Kuşadası, Startseite">
+      <span class="logo-wort">Emlak</span>
+      <span class="logo-ort">Kuşadası</span>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#zielgruppen">Für wen</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#kusadasi">Kuşadası</a>
+      <a href="#berater">KI-Berater</a>
+    </nav>
+    <a class="knopf knopf-klein" href="#kontakt">Beratung anfragen</a>
+  </div>
 </header>
 
-<main id="main" class="shell">
+<main id="main">
+
+  <!-- HERO -->
   <section class="hero">
-    <p class="eyebrow">Immobilien · KI-Assistent</p>
-    <h1>Ihre Immobilienfragen, sofort beantwortet.</h1>
-    <p class="lead">Platzhaltertext: Hier stellt sich Emlak vor. Kauf, Verkauf, Vermietung und Bewertung, persönlich und mit KI-Unterstützung.</p>
+    <svg class="hero-bild" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="himmel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0f2a3d"/>
+          <stop offset=".55" stop-color="#2c5873"/>
+          <stop offset="1" stop-color="#d9a873"/>
+        </linearGradient>
+        <linearGradient id="meer" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2a5a73"/>
+          <stop offset="1" stop-color="#0c2232"/>
+        </linearGradient>
+        <radialGradient id="sonne" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#f6dcb0"/>
+          <stop offset=".6" stop-color="#e9b57a" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#e9b57a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="760" fill="url(#himmel)"/>
+      <circle cx="1060" cy="470" r="190" fill="url(#sonne)"/>
+      <circle cx="1060" cy="470" r="46" fill="#f6dcb0"/>
+      <path d="M0 470 C 180 400 300 420 430 455 C 560 490 640 430 780 440 C 900 450 960 500 1100 495 C 1250 490 1340 455 1440 460 L1440 520 L0 520 Z" fill="#1d4257" opacity=".75"/>
+      <path d="M0 500 C 140 470 260 480 380 500 C 520 522 620 490 760 498 C 880 505 980 520 1440 505 L1440 540 L0 540 Z" fill="#163649"/>
+      <rect y="520" width="1440" height="240" fill="url(#meer)"/>
+      <g stroke="#f6dcb0" stroke-linecap="round" opacity=".55">
+        <line x1="990" y1="545" x2="1130" y2="545" stroke-width="3"/>
+        <line x1="1010" y1="568" x2="1110" y2="568" stroke-width="2"/>
+        <line x1="1030" y1="592" x2="1090" y2="592" stroke-width="2"/>
+        <line x1="1045" y1="618" x2="1075" y2="618" stroke-width="1.5"/>
+      </g>
+      <g stroke="#9cc0d1" stroke-linecap="round" opacity=".18" stroke-width="1.5">
+        <line x1="120" y1="580" x2="300" y2="580"/>
+        <line x1="420" y1="625" x2="640" y2="625"/>
+        <line x1="200" y1="680" x2="380" y2="680"/>
+        <line x1="700" y1="700" x2="900" y2="700"/>
+      </g>
+    </svg>
+    <div class="hero-innen">
+      <p class="eyebrow eyebrow-hell">Maklerbüro in Kuşadası · Türkische Ägäis</p>
+      <h1>Ihr Zuhause<br>an der Ägäis.</h1>
+      <p class="lead">Ferienhaus, Investment oder Neuanfang unter der Sonne: Wir finden die Immobilie, die zu Ihnen passt, und begleiten Sie persönlich vom ersten Gespräch bis zum Eintrag ins Grundbuch.</p>
+      <div class="hero-aktionen">
+        <a class="knopf" href="#kontakt">Persönliche Beratung</a>
+        <a class="knopf knopf-rand" href="#berater">Frage an unseren KI-Berater</a>
+      </div>
+      <ul class="hero-punkte">
+        <li>Vor Ort in Kuşadası</li>
+        <li>Beratung auf Deutsch</li>
+        <li>Begleitung bis zum Tapu</li>
+      </ul>
+    </div>
   </section>
 
-  <section class="chat" aria-labelledby="chat-titel">
-    <h2 id="chat-titel">Fragen Sie unseren KI-Assistenten</h2>
-    <div class="verlauf" id="verlauf" aria-live="polite">
-      <p class="msg msg-assistant">Hallo! Wie kann ich Ihnen rund um Immobilien helfen?</p>
+  <!-- ZIELGRUPPEN -->
+  <section class="abschnitt" id="zielgruppen">
+    <div class="shell">
+      <p class="eyebrow">Für wen wir da sind</p>
+      <h2>Drei Wege an die Ägäis.</h2>
+      <p class="abschnitt-lead">Unsere Kunden kommen vor allem aus dem Ausland. Jeder mit einem anderen Ziel, alle mit dem gleichen Wunsch: sicher und ohne Überraschungen ankommen.</p>
+      <div class="karten karten-3">
+        <article class="karte">
+          <div class="karte-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M8 40h32M12 40V22l12-9 12 9v18M20 40V29h8v11" /><circle cx="36" cy="10" r="4"/></svg>
+          </div>
+          <h3>Ferienhaus</h3>
+          <p>Ihr Rückzugsort für die schönsten Wochen des Jahres. Mit Meerblick, Pool oder in Strandnähe, und auf Wunsch vermietet, wenn Sie nicht da sind.</p>
+        </article>
+        <article class="karte">
+          <div class="karte-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M8 40h32M12 34l8-8 6 6 12-14"/><path d="M30 18h8v8"/></svg>
+          </div>
+          <h3>Investment</h3>
+          <p>Wohnungen als Kapitalanlage in einer gefragten Urlaubsregion. Wir zeigen Ihnen ehrlich, was Lage, Nachfrage und Vermietung realistisch hergeben.</p>
+        </article>
+        <article class="karte">
+          <div class="karte-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M6 30c6-2 10-2 18 0s12 2 18 0M6 38c6-2 10-2 18 0s12 2 18 0"/><circle cx="24" cy="14" r="6"/></svg>
+          </div>
+          <h3>Auswandern</h3>
+          <p>Ein neues Leben an der Küste. Wir helfen bei der Wahl des richtigen Viertels und stehen Ihnen auch nach dem Einzug mit Rat und Kontakten zur Seite.</p>
+        </article>
+      </div>
     </div>
-    <form class="eingabe" id="chat-form">
-      <label class="sr-only" for="frage">Ihre Frage</label>
-      <input id="frage" name="frage" type="text" maxlength="2000" autocomplete="off" placeholder="z. B. Was kostet eine Immobilienbewertung?" required>
-      <button type="submit">Senden</button>
-    </form>
-    <p class="hinweis">Die KI kann sich irren. Für verbindliche Auskünfte sprechen Sie bitte mit uns persönlich.</p>
   </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="abschnitt abschnitt-sand" id="leistungen">
+    <div class="shell">
+      <p class="eyebrow">Leistungen</p>
+      <h2>Kaufen, mieten, verkaufen.<br>Alles aus einer Hand.</h2>
+      <div class="karten karten-2">
+        <article class="karte karte-flach">
+          <span class="karte-nr">01</span>
+          <h3>Immobilie kaufen</h3>
+          <p>Ausgewählte Wohnungen, Villen und Ferienhäuser in Kuşadası und Umgebung. Besichtigung vor Ort oder per Video, wenn Sie noch nicht anreisen können.</p>
+        </article>
+        <article class="karte karte-flach">
+          <span class="karte-nr">02</span>
+          <h3>Mieten und vermieten</h3>
+          <p>Ob Sie selbst zur Miete wohnen möchten oder Ihre Immobilie in gute Hände geben wollen: Wir finden passende Mieter und Objekte.</p>
+        </article>
+        <article class="karte karte-flach">
+          <span class="karte-nr">03</span>
+          <h3>Für Eigentümer</h3>
+          <p>Sie möchten verkaufen oder vermieten? Wir bewerten Ihre Immobilie realistisch, präsentieren sie hochwertig und erreichen gezielt Käufer aus dem Ausland.</p>
+        </article>
+        <article class="karte karte-flach">
+          <span class="karte-nr">04</span>
+          <h3>Besondere Wünsche</h3>
+          <p>Sie suchen etwas, das es nicht auf jedem Portal gibt? Sagen Sie uns, was Sie sich vorstellen. Wir suchen gezielt, auch abseits des offenen Marktes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABLAUF -->
+  <section class="abschnitt" id="ablauf">
+    <div class="shell">
+      <p class="eyebrow">So arbeiten wir</p>
+      <h2>In vier Schritten zu Ihrer Immobilie.</h2>
+      <ol class="schritte">
+        <li>
+          <h3>Kennenlernen</h3>
+          <p>Wir sprechen über Ihre Wünsche, Ihr Budget und Ihren Zeitplan. Per Telefon, Video oder bei uns im Büro.</p>
+        </li>
+        <li>
+          <h3>Auswahl und Besichtigung</h3>
+          <p>Sie erhalten eine persönliche Vorauswahl. Wir organisieren die Besichtigungen und sagen Ihnen offen, was für und was gegen ein Objekt spricht.</p>
+        </li>
+        <li>
+          <h3>Prüfung und Kauf</h3>
+          <p>Wir begleiten Sie durch Prüfung der Unterlagen, Behördengänge und den Eintrag ins Grundbuch (Tapu). Für rechtliche Fragen arbeiten wir mit Fachleuten zusammen.</p>
+        </li>
+        <li>
+          <h3>Ankommen</h3>
+          <p>Auch nach dem Kauf sind wir für Sie da: bei Strom- und Wasseranschluss, Vermietung oder der Suche nach Handwerkern.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- KUSADASI -->
+  <section class="abschnitt abschnitt-dunkel" id="kusadasi">
+    <div class="shell kusadasi">
+      <div>
+        <p class="eyebrow eyebrow-hell">Warum Kuşadası</p>
+        <h2>Ägäis, Geschichte und Lebensqualität.</h2>
+        <p class="abschnitt-lead">Kuşadası verbindet lange Sommer mit einer lebendigen Stadt, die das ganze Jahr bewohnt ist. Hier leben Einheimische, Rückkehrer und Menschen aus ganz Europa Tür an Tür.</p>
+      </div>
+      <ul class="fakten">
+        <li><strong>Etwa 1 Stunde</strong><span>bis zum Flughafen Izmir</span></li>
+        <li><strong>Ephesos</strong><span>antike Weltkulturerbestätte direkt nebenan</span></li>
+        <li><strong>Marina und Strände</strong><span>Yachthafen, Buchten und Promenade</span></li>
+        <li><strong>Ganzjährig belebt</strong><span>Ärzte, Märkte und Schulen vor Ort</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- KI-BERATER -->
+  <section class="abschnitt" id="berater">
+    <div class="shell berater">
+      <div class="berater-text">
+        <p class="eyebrow">KI-Berater</p>
+        <h2>Erste Fragen? Fragen Sie einfach.</h2>
+        <p class="abschnitt-lead">Unser KI-Berater beantwortet allgemeine Fragen rund um den Immobilienkauf in der Türkei, rund um die Uhr und in Ihrer Sprache. Für alles Konkrete sind wir persönlich für Sie da.</p>
+        <div class="vorschlaege" id="vorschlaege">
+          <button type="button">Wie läuft ein Kauf als Ausländer ab?</button>
+          <button type="button">Welche Nebenkosten kommen beim Kauf dazu?</button>
+          <button type="button">Welche Viertel in Kuşadası eignen sich für ein Ferienhaus?</button>
+        </div>
+      </div>
+      <div class="chat" aria-labelledby="chat-titel">
+        <div class="chat-kopf">
+          <span class="chat-punkt" aria-hidden="true"></span>
+          <h3 id="chat-titel">Emlak KI-Berater</h3>
+        </div>
+        <div class="verlauf" id="verlauf" aria-live="polite">
+          <p class="msg msg-assistant">Merhaba und herzlich willkommen! Ich beantworte gern Ihre Fragen zu Immobilien in Kuşadası. Was möchten Sie wissen?</p>
+        </div>
+        <form class="eingabe" id="chat-form">
+          <label class="sr-only" for="frage">Ihre Frage</label>
+          <input id="frage" name="frage" type="text" maxlength="2000" autocomplete="off" placeholder="Ihre Frage …" required>
+          <button type="submit">Senden</button>
+        </form>
+        <p class="hinweis">Die KI kann sich irren und ersetzt keine Rechts- oder Steuerberatung.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="abschnitt abschnitt-sand" id="kontakt">
+    <div class="shell kontakt">
+      <div>
+        <p class="eyebrow">Kontakt</p>
+        <h2>Lassen Sie uns sprechen.</h2>
+        <p class="abschnitt-lead">Erzählen Sie uns, was Sie suchen oder was Sie verkaufen möchten. Wir melden uns persönlich bei Ihnen.</p>
+      </div>
+      <!-- TODO: echte Kontaktdaten eintragen -->
+      <ul class="kontakt-liste">
+        <li><span>Telefon / WhatsApp</span><strong>+90 … (folgt)</strong></li>
+        <li><span>E-Mail</span><strong>info@… (folgt)</strong></li>
+        <li><span>Büro</span><strong>Kuşadası, Aydın · Adresse folgt</strong></li>
+      </ul>
+    </div>
+  </section>
+
 </main>
 
 <footer class="fuss">
-  <span>© <span id="year"></span> Emlak</span>
-  <!-- TODO: Impressum und Datenschutz verlinken (Pflicht vor dem Livegang) -->
+  <div class="shell fuss-innen">
+    <span class="logo logo-klein"><span class="logo-wort">Emlak</span> <span class="logo-ort">Kuşadası</span></span>
+    <span>© <span id="year"></span> Emlak Kuşadası</span>
+    <!-- TODO: Impressum und Datenschutz verlinken (Pflicht vor dem Livegang) -->
+    <span class="fuss-links"><a href="#">Impressum</a> · <a href="#">Datenschutz</a></span>
+  </div>
 </footer>
 
 <script src="script.js" defer></script>
